@@ -32,17 +32,6 @@ It runs in two modes, automatically:
 
 The status badge in the top-right of the UI always shows which mode is active.
 
-## Why this project (for the interview)
-
-This maps directly onto the AI-agent work on the resume — the Doc-to-Test-Case
-agent, the natural-language-to-query agent, and RCA-from-logs — but as a single,
-demoable, full-stack artifact instead of an internal Copilot Studio flow:
-same pattern (LLM + guardrails + structured output), applied to Playwright
-specifically. It's also a good hook for "how would you make this production-grade,"
-since the honest next steps (real Playwright execution in a sandboxed runner,
-persistent DB instead of a JSON file, auth, streaming responses) are easy to
-talk through live.
-
 ## Tech stack
 
 - **Frontend:** React 18 + TypeScript + Vite (no CSS framework — hand-built

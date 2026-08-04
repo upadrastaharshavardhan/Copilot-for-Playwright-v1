@@ -1,7 +1,11 @@
 # Copilot for Playwright — AI QA Console
+#Generate Tests
 <img width="1366" height="648" alt="image" src="https://github.com/user-attachments/assets/1b0fe51e-748e-47fa-831b-2b3b8ec244bc" />
+#Self-Heal Locator
 <img width="1365" height="647" alt="image" src="https://github.com/user-attachments/assets/eba304fd-1cda-4a99-bf25-1e424c4d986d" />
+#Failure RCA
 <img width="1360" height="646" alt="image" src="https://github.com/user-attachments/assets/fb294848-2695-4f3d-a928-9be415625115" />
+#Run History
 <img width="1362" height="643" alt="image" src="https://github.com/user-attachments/assets/05acb8fa-eb9f-4cc0-b72d-bb1bb36ee284" />
 
 

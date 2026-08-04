@@ -97,7 +97,7 @@ ai-playwright-copilot/
         └── styles/              # design tokens + layout CSS
 ```
 
-## Talking points for the panel
+## QA
 
 - **Why template mode exists at all:** shows you design for reliability and
   cost, not just "call the LLM for everything" — the app degrades gracefully

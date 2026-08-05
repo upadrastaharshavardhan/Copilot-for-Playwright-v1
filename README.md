@@ -9,7 +9,8 @@
  Run History (Session Log)
 <img width="1362" height="643" alt="image" src="https://github.com/user-attachments/assets/05acb8fa-eb9f-4cc0-b72d-bb1bb36ee284" />
 
-
+Live AI mode (API key set here)
+<img width="1157" height="432" alt="image" src="https://github.com/user-attachments/assets/532990a5-8170-4ef3-bc91-b81657971f5f" />
 
 An AI-powered console for Playwright automation testers, built around three
 things QA engineers actually lose time on:
